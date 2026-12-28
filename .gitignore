@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+database/*.sql
+.env
+bot.py
